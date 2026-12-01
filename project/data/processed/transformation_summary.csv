@@ -1,0 +1,4 @@
+commodity,source_series_id,raw_records,clean_records,missing_prices,invalid_dates,invalid_prices,duplicate_records,rejected_records
+Brent Crude Oil,DCOILBRENTEU,10295,9122,1173,0,0,0,1173
+WTI Crude Oil,DCOILWTICO,10654,9537,1117,0,0,0,1117
+Henry Hub Natural Gas,DHHNGSP,7781,5722,2059,0,0,0,2059
